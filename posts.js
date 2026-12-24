@@ -9,7 +9,7 @@ const POSTS = [
   {
     id: 4,
     date: "2026.12.25",
-    title: "【早良区・野芥】丸みショート×ピンクベージュ｜髪質改善カラー",
+    title: "【早良区・野芥】丸みショート×ピンクベージュ",
     author: "吉田 亜友莉",
     img: "img/blog4.jpg",
     body: [
