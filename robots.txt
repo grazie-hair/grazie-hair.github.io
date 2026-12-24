@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://grazie-hair.github.io/sitemap.xml
